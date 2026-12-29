@@ -3,16 +3,17 @@
 <title>골프 첫걸음 수업</title>
 <meta name="claude:search" content="골프를 처음 배우는 사람을 위한 한국어 수업자료 홈페이지. 9개 수업을 스코어카드처럼 골라 읽고, 볼 위치와 스윙 순서 그림을 움직여 보고, 벌타 상황을 확인하고, 수업마다 퀴즈를 푼다. 첫 화면은 스크롤하면 공이 티에서 홀까지 날아가는 3D 골프장이다. 골프 입문 강의, 골프 레슨 교재, 용어 사전.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e5237">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1f17);--ink:light-dark(#12251c,#eaf3ec);--mute:light-dark(#4a5f54,#a9beb1);--line:light-dark(#cfdcd3,#2c4639);--soft:light-dark(#e9f4e4,#143024);--deep:light-dark(#0e5237,#0a3a27);--sky:light-dark(#bfe5f1,#12323f);--sky2:light-dark(#eaf7f5,#2b5a5e);--h1:light-dark(#9fcfc0,#1f4a48);--h2:light-dark(#5fa981,#1b4a38);--g1:light-dark(#3c9157,#1a5a3a);--g2:light-dark(#7cc36a,#2f7d4a);--g3:light-dark(#a5da83,#4b9a5a);--sand:#f0dba9;--red:light-dark(#cf2a24,#ff7a6e);--flag:#e5322d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{font-size:100%}html.big{font-size:128%}
+html{font-size:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}html.big{font-size:128%}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
 h1,h2,h3,.do{font-family:"Do Hyeon","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
 h1{font-size:clamp(2.2rem,6vw,3.3rem)}h2{font-size:1.85rem;margin-bottom:.7rem}h3{font-size:1.3rem;margin-bottom:.3rem}
-p{margin:0 0 .8rem;max-width:42rem}a{color:inherit}ul,ol{margin:0;padding-left:1.25rem}li{margin-bottom:.45rem;max-width:42rem}
+p,li,dd{text-wrap:pretty}p{margin:0 0 .8rem;max-width:42rem}a{color:inherit}ul,ol{margin:0;padding-left:1.25rem}li{margin-bottom:.45rem;max-width:42rem}
 svg{display:block;width:100%;height:auto}svg text{font-family:inherit;fill:currentColor}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--flag);outline-offset:2px}
@@ -40,7 +41,7 @@ nav .do{font-size:1.4rem;margin-right:auto}nav a[aria-current]{box-shadow:inset 
 .lhead{background:#8fcbe6 center 60%/cover;padding-block:clamp(120px,20vw,230px) 0;color:#fff}.lhead .in{background:#0e5237;padding:22px 26px 26px;border-radius:6px 6px 0 0}.lhead .in{margin-inline:auto}.lhead .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 28px;align-items:center}
 .flagno{width:92px}.lhead p{margin:.6rem 0 0;font-size:1.12rem}
 .time{display:flex;margin-top:18px;border-radius:6px;overflow:hidden;color:#fff;font-size:.9rem;grid-column:1/-1}
-.time span{padding:8px 4px;text-align:center;background:#1f7a52}.time span:nth-child(2){background:#17654a}.time span:nth-child(3){background:#17607c}.time span:nth-child(4){background:#33485a}
+.time b{font-weight:400}.time span{padding:8px 4px;text-align:center;background:#1f7a52}.time span:nth-child(2){background:#17654a}.time span:nth-child(3){background:#17607c}.time span:nth-child(4){background:#33485a}
 .pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
 .pick button,.opt{min-height:46px;padding:6px 16px;border:1.5px solid var(--line);background:var(--bg);border-radius:6px;text-align:left}
 .pick button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
@@ -58,9 +59,33 @@ input[type=range]{width:100%;height:44px;accent-color:#c9271f}
 small,.note{font-size:.92rem;color:var(--mute)}.deep .note{color:#d9ebdf}
 .js [data-v]{display:none}.js [data-v].on{display:block}
 @media(max-width:760px){.cols,.two,.three{grid-template-columns:minmax(0,1fr)}.gl{columns:1}.flagno{width:64px}.lhead .in{gap:6px 16px}nav .do{width:100%;min-height:42px}}
+/* 핸드폰 */
+@media(max-width:760px){
+body{font-size:1.09rem;line-height:1.75}
+.band{padding-block:36px}h2{font-size:1.75rem;line-height:1.2}h3{font-size:1.4rem;margin-bottom:.4rem}li{margin-bottom:.65rem}
+small,.note{font-size:1rem;line-height:1.65}
+nav{position:sticky;top:0;z-index:5;font-size:16px}nav .in{flex-wrap:nowrap;gap:0 16px}nav a,nav button{min-height:52px;white-space:nowrap}nav .do{width:auto;min-height:52px;font-size:21px}
+#scorecard{scroll-margin-top:52px}
+.story{height:400vh}.stage{top:52px;height:calc(100vh - 52px);height:calc(100svh - 52px)}.no-3d .stage{top:0}
+.cols,.two,.three{gap:32px}.cols{gap:0}
+.fig{gap:0}.fig>div{display:contents}.fig>svg{order:1;margin-bottom:20px}.fig .out{order:2;min-height:0}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:20px}#setb,.big .pick{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pick button{min-height:50px;padding:6px 4px;text-align:center;font-size:1rem;line-height:1.3}.opt{min-height:54px}.q div{gap:10px}.q legend{line-height:1.5}
+.lhead{padding-block:84px 0}.lhead .in{padding:20px 18px 22px;gap:6px 14px}.lhead h1{font-size:2.1rem}
+.time{font-size:1rem;line-height:1.4}.time b{display:block;font-weight:600}
+.cardrow{grid-template-columns:2.4rem minmax(0,1fr) auto;gap:2px 12px;padding:16px 0}.cardrow>span{display:contents}.cardrow b{grid-row:1/3;align-self:start;line-height:1}.cardrow em{grid-area:1/3;font-size:1rem}.cardrow small{grid-area:2/2/3/4;font-size:1rem;line-height:1.55}
+.chk{min-height:54px;line-height:1.4}.note li a{display:inline-block;padding:9px 0}.note li{margin:0}
+.pn{flex-direction:column-reverse;align-items:stretch;gap:8px}.pn a{justify-content:center;min-height:54px;text-align:center}
+.two svg text{font-size:22px}#short text{font-size:42px}
+}
+@media(max-width:359px){nav .w{display:none}}
+@media(max-width:760px){.big .cap.first h1{font-size:2.1rem}.big .cap.first p{font-size:1rem;line-height:1.6}}
+@media(max-width:760px) and (max-height:620px){.cap.first .hint{display:none}}
+/* 가로로 눕힌 핸드폰 */
+@media(max-height:500px){nav{position:static}nav .do{width:auto}.stage{top:0;height:100vh;height:100svh;min-height:0}.cap.first{top:16px}.cap.first h1{font-size:2.1rem}.cap.first p{font-size:1rem;margin-top:.4rem}.cap.first .hint{display:none}.cap{bottom:16px;padding:14px 18px}.cap .btn{margin-top:10px}.no-3d .stage{min-height:360px}}
 </style></head><body>
 <script>document.documentElement.classList.add('js')</script>
-<nav><div class="in"><a class="do" href="#home">골프 첫걸음</a><a href="#home">수업 목록</a><a href="#terms">용어 사전</a><button id="big" aria-pressed="false">글자 크게</button></div></nav>
+<nav><div class="in"><a class="do" href="#home">골프 첫걸음</a><a href="#home">수업<span class="w">&nbsp;목록</span></a><a href="#terms">용어<span class="w">&nbsp;사전</span></a><button id="big" aria-pressed="false">글자 크게</button></div></nav>
 <main>
 
 <div data-v="home" class="on">
@@ -76,20 +101,20 @@ small,.note{font-size:.92rem;color:var(--mute)}.deep .note{color:#d9ebdf}
 <section class="band"><div class="in two top"><div><h2>혼자 볼 때</h2><p>1번부터 차례로 읽고, 연습을 한 뒤 퀴즈를 풀어 보세요. 퀴즈 점수와 준비물 체크는 지금 쓰는 기기에만 저장됩니다.</p></div><div><h2>수업에서 쓸 때</h2><p>한 수업은 60분 기준이며 설명, 시범, 연습, 확인 시간이 나뉘어 있습니다. 화면에 띄울 때는 위의 ‘글자 크게’를 누르세요.</p></div></div></section>
 </div>
 
-<article data-v="class-1"><section class="band"><div class="in two"><div><h2>한 홀은 이렇게 생겼습니다</h2><div class="pick" id="mapb"></div><div class="out" id="mapo" aria-live="polite"></div></div>
+<article data-v="class-1"><section class="band"><div class="in two fig"><div><h2>한 홀은 이렇게 생겼습니다</h2><div class="pick" id="mapb"></div><div class="out" id="mapo" aria-live="polite"></div></div>
 <svg viewBox="0 0 420 470" id="map" role="img" aria-label="위에서 내려다본 홀 지도"><rect width="420" height="470" rx="8" fill="var(--g1)"/><path d="M170 380Q120 300 170 240Q230 180 200 120Q230 70 285 100Q330 190 270 260Q225 320 250 380Z" fill="var(--g2)"/><ellipse cx="250" cy="82" rx="62" ry="42" fill="var(--g3)"/><path d="M262 84V38" stroke="#fff" stroke-width="3"/><path d="M263 38l30 10-30 11Z" fill="var(--flag)"/><path d="M325 95Q360 70 380 105Q375 140 340 132Q315 120 325 95Z" fill="var(--sand)"/><path d="M50 200Q95 165 135 205Q140 265 90 280Q35 265 50 200Z" fill="#5fb3cd"/><path d="M50 200Q95 165 135 205Q140 265 90 280Q35 265 50 200Z" fill="none" stroke="var(--flag)" stroke-width="3" stroke-dasharray="7 6"/><rect x="180" y="405" width="62" height="34" rx="5" fill="var(--g3)"/><circle cx="211" cy="422" r="5" fill="#fff"/><path d="M400 10V460" stroke="#fff" stroke-width="4" stroke-dasharray="4 16"/><g id="ring" fill="none" stroke="#fff" stroke-width="4"><circle r="30"/></g></svg></div></section>
 <section class="band soft"><div class="in two top"><div><h2>적게 칠수록 좋은 점수</h2><p>한 라운드는 보통 18홀입니다. 홀마다 기준 타수인 ‘파’가 정해져 있고, 파3, 파4, 파5홀이 섞여 합계는 대개 72타 안팎입니다.</p><p>헛스윙도 공을 치려고 했다면 1타입니다. 벌타까지 모두 더한 것이 그 홀의 점수입니다.</p></div><div><h3>파4 홀에서 부르는 이름</h3><div class="bars" id="score"></div></div></div></section>
 <section class="band"><div class="in two top"><div><h2>연습</h2><ol class="steps"><li>위 지도에서 구역 이름을 가리고 여섯 곳을 말해 봅니다.</li><li>파5 홀에서 6타, 파3 홀에서 2타면 각각 무엇인지 답해 봅니다. 답은 보기와 버디입니다.</li></ol></div><div><h2>자주 하는 오해</h2><ul><li>처음부터 파를 목표로 하지 않아도 됩니다. 홀마다 파보다 2타 많은 더블보기면 첫 목표로 충분합니다.</li><li>멀리 치는 것보다 다음 샷을 치기 쉬운 곳에 보내는 것이 타수를 줄입니다.</li></ul></div></div></section></article>
 
-<article data-v="class-2"><section class="band"><div class="in two"><div><h2>누운 각도가 클수록 높이 뜹니다</h2><div class="pick" id="clubb"></div><div class="out" id="clubo" aria-live="polite"></div></div><svg viewBox="0 0 480 300" id="clubs" role="img" aria-label="클럽별 탄도 그림"></svg></div></section>
+<article data-v="class-2"><section class="band"><div class="in two fig"><div><h2>누운 각도가 클수록 높이 뜹니다</h2><div class="pick" id="clubb"></div><div class="out" id="clubo" aria-live="polite"></div></div><svg viewBox="0 0 480 300" id="clubs" role="img" aria-label="클럽별 탄도 그림"></svg></div></section>
 <section class="band soft"><div class="in three"><div><h3>몇 개가 필요한가요</h3><p>규칙상 최대 14개입니다. 처음에는 드라이버, 유틸리티, 7번과 9번 아이언, 샌드웨지, 퍼터 정도면 연습할 수 있습니다.</p></div><div><h3>새로 사야 하나요</h3><p>처음 몇 주는 연습장이나 스크린골프장의 대여 클럽으로 충분합니다. 스윙이 조금 자리 잡은 뒤 고르는 편이 실패가 적습니다.</p></div><div><h3>무엇부터 연습하나요</h3><p>7번 아이언입니다. 길이와 각도가 중간이라 기본 스윙을 익히기 좋습니다. 드라이버는 그다음입니다.</p></div></div></section>
 <section class="band"><div class="in two top"><div><h2>연습</h2><ol class="steps"><li>클럽을 길이 순서로 늘어놓고 이름을 말해 봅니다.</li><li>7번 아이언과 샌드웨지로 같은 크기의 스윙을 10개씩 하고 높이와 거리를 비교합니다.</li></ol></div><div><h2>자주 하는 실수</h2><ul><li>공을 띄우려고 손으로 퍼 올립니다. 띄우는 일은 클럽의 각도가 합니다.</li><li>거리가 모자라면 더 세게 칩니다. 같은 스윙으로 한 단계 긴 클럽을 잡는 것이 먼저입니다.</li></ul></div></div></section></article>
 
 <article data-v="class-3"><section class="band"><div class="in"><h2>그립은 공과 만나는 유일한 연결점입니다</h2><p class="note">오른손잡이 기준입니다. 왼손잡이는 좌우를 바꿔 읽으세요.</p><div class="two top"><ol class="steps"><li>클럽 바닥을 땅에 바르게 놓고, 왼손 손가락 쪽으로 그립을 감아쥡니다. 손바닥 깊숙이 쥐지 않습니다.</li><li>내려다봤을 때 왼손 등의 뼈마디가 두세 개 보이는지 확인합니다.</li><li>오른손 손바닥으로 왼손 엄지를 덮습니다. 두 손이 떨어지지 않게 붙입니다.</li><li>클럽이 빠지지 않을 만큼만 쥡니다. 팔뚝이 딱딱해지면 너무 센 것입니다.</li></ol><dl><dt>오버래핑 그립</dt><dd>오른손 새끼손가락을 왼손 검지와 중지 사이에 얹습니다. 가장 널리 쓰입니다.</dd><dt>인터로킹 그립</dt><dd>오른손 새끼손가락과 왼손 검지를 겁니다. 손이 작은 분이 편해하는 경우가 많습니다.</dd><dt>베이스볼 그립</dt><dd>열 손가락으로 모두 쥡니다. 쥐는 힘이 약한 분이나 어린이에게 쉽습니다.</dd></dl></div></div></section>
-<section class="band soft"><div class="in two"><div><h2>클럽마다 공 위치가 다릅니다</h2><div class="pick" id="setb"></div><div class="out" id="seto" aria-live="polite"></div></div><svg viewBox="0 0 480 300" id="setup" role="img" aria-label="위에서 본 발과 공의 위치"></svg></div></section>
+<section class="band soft"><div class="in two fig"><div><h2>클럽마다 공 위치가 다릅니다</h2><div class="pick" id="setb"></div><div class="out" id="seto" aria-live="polite"></div></div><svg viewBox="0 0 480 300" id="setup" role="img" aria-label="위에서 본 발과 공의 위치"></svg></div></section>
 <section class="band"><div class="in two top"><div><h2>연습</h2><ol class="steps"><li>공 뒤에서 목표를 보고, 공 앞 1m 안에 있는 풀잎이나 자국을 하나 고릅니다.</li><li>클럽 면을 그 점에 먼저 맞추고, 발은 그다음에 놓습니다.</li><li>엉덩이를 뒤로 빼듯 상체를 숙이고 무릎은 살짝만 굽힙니다. 팔은 어깨 아래로 늘어뜨립니다.</li><li>잡고, 서고, 풀기를 10번 반복합니다. 공은 치지 않습니다.</li></ol></div><div><h2>자주 하는 실수</h2><ul><li>몸을 깃발에 맞춥니다. 깃발에 맞추는 것은 클럽 면이고, 발끝 선은 그와 나란히 왼쪽을 봅니다.</li><li>등을 둥글게 말고 섭니다. 몸이 돌지 않고 허리에 부담이 갑니다.</li></ul></div></div></section></article>
 
-<article data-v="class-4"><section class="band"><div class="in two"><div><h2>스윙을 여섯 장면으로 봅니다</h2><div class="pick" id="swb"></div><label for="sw">막대를 밀어 천천히 움직여 보세요</label><input type="range" id="sw" min="0" max="500" value="0"><div class="out" id="swo" aria-live="polite"></div></div><svg viewBox="0 0 440 420" id="swing" role="img" aria-label="정면에서 본 스윙 동작"></svg></div></section>
+<article data-v="class-4"><section class="band"><div class="in two fig"><div><h2>스윙을 여섯 장면으로 봅니다</h2><div class="pick" id="swb"></div><label for="sw">막대를 밀어 천천히 움직여 보세요</label><input type="range" id="sw" min="0" max="500" value="0"><div class="out" id="swo" aria-live="polite"></div></div><svg viewBox="0 0 440 420" id="swing" role="img" aria-label="정면에서 본 스윙 동작"></svg></div></section>
 <section class="band soft"><div class="in"><h2>작게 시작해서 키웁니다</h2><div class="three"><div><h3>허리 높이</h3><p>두 손이 허리까지만 오갑니다. 공이 클럽 가운데에 맞는 느낌을 익힙니다. 20개.</p></div><div><h3>가슴 높이</h3><p>왼팔이 땅과 나란할 때까지 듭니다. 클럽이 위를 향해 팔과 L자가 됩니다. 20개.</p></div><div><h3>전체 스윙</h3><p>어깨까지 돌리고 끝까지 마무리합니다. 힘은 70%만 씁니다. 10개.</p></div></div></div></section>
 <section class="band"><div class="in two top"><div><h2>자주 하는 실수</h2><ul><li>공을 끝까지 보려고 머리를 억지로 고정합니다. 맞은 뒤에는 고개가 몸과 함께 돌아가야 합니다.</li><li>팔로만 내려칩니다. 왼발에 체중을 싣고 몸이 돌면 팔은 따라옵니다.</li><li>마무리에서 흔들립니다. 3초 동안 서 있지 못하면 스윙이 너무 센 것입니다.</li></ul></div><div><h2>몸을 지키는 법</h2><ul><li>시작 전 5분 동안 어깨, 허리, 손목을 풉니다.</li><li>공 10개마다 1분 쉽니다. 초보자는 지치면 자세가 먼저 무너집니다.</li><li>손목, 팔꿈치, 허리가 아프면 멈추세요. 통증이 이어지면 진료를 받는 것이 먼저입니다.</li></ul></div></div></section></article>
 
@@ -137,7 +162,7 @@ const card=()=>{const row=(l,i)=>`<a class="cardrow" href="#class-${i+1}"><b cla
  const n=L.findIndex((_,i)=>!full(i)),g=$('#go');g.href='#class-'+(n<0?1:n+1);g.textContent=n<0?'처음부터 복습하기':n?`${n+1}번 수업 이어서 하기`:'1번 수업 시작하기'};
 // 수업 머리말, 퀴즈, 이전·다음
 L.forEach((l,i)=>{const a=$(`[data-v=class-${i+1}]`),nm=['설명','시범','연습','확인'];
-a.insertAdjacentHTML('afterbegin',`<header class="band lhead" style="background-image:url(img/class-${i+1}.webp)"><div class="in"><svg class="flagno" viewBox="0 0 92 110" aria-hidden="true"><ellipse cx="22" cy="103" rx="20" ry="5" fill="var(--g1)"/><path d="M20 103V6" stroke="#fff" stroke-width="4"/><path d="M22 7Q55 0 90 12V60Q55 50 22 60Z" fill="#cf2a24"/><text x="54" y="46" font-size="38" text-anchor="middle" style="fill:#fff;font-family:'Do Hyeon',sans-serif">${i+1}</text></svg><div><h1>${l[0]}</h1><p>${l[1]}</p></div><div class="time" role="img" aria-label="60분 수업 시간 배분: ${nm.map((n,k)=>n+' '+l[2][k]+'분').join(', ')}">${l[2].map((m,k)=>`<span style="flex:${Math.max(m,9)}">${nm[k]} ${m}분</span>`).join('')}</div></div></header>`);
+a.insertAdjacentHTML('afterbegin',`<header class="band lhead" style="background-image:url(img/class-${i+1}.webp)"><div class="in"><svg class="flagno" viewBox="0 0 92 110" aria-hidden="true"><ellipse cx="22" cy="103" rx="20" ry="5" fill="var(--g1)"/><path d="M20 103V6" stroke="#fff" stroke-width="4"/><path d="M22 7Q55 0 90 12V60Q55 50 22 60Z" fill="#cf2a24"/><text x="54" y="46" font-size="38" text-anchor="middle" style="fill:#fff;font-family:'Do Hyeon',sans-serif">${i+1}</text></svg><div><h1>${l[0]}</h1><p>${l[1]}</p></div><div class="time" role="img" aria-label="60분 수업 시간 배분: ${nm.map((n,k)=>n+' '+l[2][k]+'분').join(', ')}">${l[2].map((m,k)=>`<span style="flex:${Math.max(m,9)}">${nm[k]} <b>${m}분</b></span>`).join('')}</div></div></header>`);
 a.insertAdjacentHTML('beforeend',`<section class="band soft"><div class="in"><h2>퀴즈</h2><div id="quiz-${i}"></div></div></section><div class="band"><div class="in pn">${i?`<a href="#class-${i}">이전: ${L[i-1][0]}</a>`:'<a href="#home">수업 목록</a>'}${i<8?`<a class="btn" href="#class-${i+2}">다음: ${L[i+1][0]}</a>`:'<a class="btn" href="#home">스코어카드 보기</a>'}</div></div>`);quiz(i)});
 function quiz(i){const d=done[i]||{};$('#quiz-'+i).innerHTML=L[i][3].map((q,k)=>`<fieldset class="q"><legend>${q[0]}</legend><div>${q[1].map((o,j)=>`<button class="opt" data-q="${i},${k},${j}" ${d[k]===j?`data-s="${j===q[2]?'ok':'no'}"`:''}>${o}</button>`).join('')}</div>${d[k]!=null?`<p role="status"><strong>${d[k]===q[2]?'맞았습니다.':'다시 골라 보세요.'}</strong> ${d[k]===q[2]?q[3]:''}</p>`:''}</fieldset>`).join('')+(full(i)?`<p><strong>3문제 중 ${pts(i)}문제 정답</strong></p>`:'')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const[i,k,j]=b.dataset.q.split(',').map(Number);(done[i]??={})[k]=j;mem.set('quiz',done);quiz(i);card();$(`[data-q="${i},${k},${j}"]`).focus()});
